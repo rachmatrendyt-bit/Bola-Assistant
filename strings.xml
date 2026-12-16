@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Bola Assistant</string>
+    <string name="accessibility_description">Dipakai hanya untuk menjalankan perintah panel notifikasi saat pengguna menekan tombol Bola Assistant.</string>
+</resources>
